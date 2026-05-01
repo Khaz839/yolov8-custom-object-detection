@@ -4,7 +4,7 @@
 This project explores training a YOLOv8 model on a custom dataset for object detection tasks.
 
 ## Process
-- Dataset annotation using Roboflow
+- Dataset annotation using Label studio
 - Model training using YOLOv8
 - Evaluation using performance metrics such as precision and mAP
 
@@ -16,7 +16,7 @@ This project explores training a YOLOv8 model on a custom dataset for object det
 ## Tools Used
 - Python
 - YOLOv8 (Ultralytics)
-- Roboflow
+- Label studio
 
 ## Status
 Completed as part of academic learning
